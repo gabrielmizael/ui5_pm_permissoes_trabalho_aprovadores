@@ -1,0 +1,29 @@
+{
+  "generationParameters": {
+    "generationDate": "Fri Apr 17 2026 17:53:22 GMT+0000 (Coordinated Universal Time)",
+    "generatorPlatform": "SAP Business Application Studio",
+    "serviceType": "SAP System (ABAP On-Premise)",
+    "metadataFilename": "",
+    "serviceUrl": "http://applications.dev.s4.atem.com.br:443/sap/opu/odata4/sap/zui_pm_pt_aprovadores/srvd/sap/zui_pm_pt_aprovadores/0001/",
+    "appName": "zbsp_pm_pt_aprovadores",
+    "appTitle": "App Title",
+    "appDescription": "An SAP Fiori application.",
+    "appNamespace": "com.atem",
+    "ui5Theme": "sap_horizon",
+    "ui5Version": "1.120.20",
+    "enableEslint": true,
+    "enableTypeScript": false,
+    "showMockDataInfo": true,
+    "generatorVersion": "1.22.0",
+    "template": "List Report Page V4",
+    "generatorName": "SAP Fiori Application Generator",
+    "entityRelatedConfig": [
+      {
+        "type": "Main Entity",
+        "value": "ZCPM_PT_APROVADORES"
+      }
+    ],
+    "launchText": "To launch the generated application, run the following from the generated application root folder:\n\n```\n    npm start\n```",
+    "valueHelpDownloaded": true
+  }
+}

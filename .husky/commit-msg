@@ -1,0 +1,30 @@
+#!/bin/bash
+
+. "$(dirname -- "$0")/_/husky.sh"
+
+# Function to check if the commit message format is correct
+check_commit_message() {
+  
+  commit_message="$(cat $1)";
+
+  # Regex pattern to match the correct commit message format
+  regex="^TransportRequest: [a-zA-Z0-9]{10} - .*$"
+
+  if [[ ! $commit_message =~ $regex ]]; then
+
+    # If the commit message is incorrect, display an error message    
+    echo "";
+    echo -e "\033[1;31m🚨 A mensagem de commit está fora de padrão!\033[0m😕";
+    echo -e "\033[1;31mA mensagem de commit deve iniciar com 'TransportRequest: <TR>', e seguido por uma sequência alfanumérica.\033[0m";
+    echo "";
+    echo -e "\033[1;30m* Exemplo: 'TransportRequest: SXDK0000000 - <Detalhamento da mensagem>'\033[0m";
+    echo "";
+    exit 1;
+  fi
+}
+# Check if the commit message format is correct
+check_commit_message "$1"
+
+# If the commit message format is correct, display a success message
+echo -e "\033[1;32m✅ A mensagem está formatada corretamente!\033[0m🙌"
+echo ""

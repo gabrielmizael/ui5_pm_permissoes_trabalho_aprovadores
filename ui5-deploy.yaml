@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://sap.github.io/ui5-tooling/schema/ui5.yaml.json
+
+specVersion: "4.0"
+metadata:
+  name: com.atem.zbsppmptaprovadores
+type: application
+builder:
+  resources:
+    excludes:
+      - /test/**
+      - /localService/**
+  customTasks:
+    - name: deploy-to-abap
+      afterTask: generateCachebusterInfo
+      configuration:
+        target:
+          destination: S4D_BusinessApplicationStudio
+          url: http://applications.dev.s4.atem.com.br:443
+        app:
+          name: ZBSP_PM_PTAPROV
+          description: Cadstro de Aprovadores Permissão de Trabalho
+          package: Z_T1_PM_COCKPIT_SEGURANCA
+          transport: S4DK946525
+        exclude:
+          - /test/
